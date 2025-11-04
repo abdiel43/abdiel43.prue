@@ -1,0 +1,135 @@
+/* VARIABLES DE COLOR Y FUENTES FUTURISTAS */
+:root {
+    --color-bg: #1A1A2E; 
+    --color-neon: #00FFD5; /* Cian brillante */
+    --color-secondary: #E94560; /* Rojo vibrante */
+    --color-text: #FFFFFF;
+    --font-heading: 'Rajdhani', sans-serif;
+    --font-body: 'Montserrat', sans-serif;
+}
+
+/* BASE Y ESTILO CIBERNÉTICO */
+body {
+    font-family: var(--font-body);
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+}
+
+h1, h2, h3 {
+    font-family: var(--font-heading);
+    color: var(--color-text);
+    text-transform: uppercase;
+}
+
+/* EFECTO NEÓN */
+.neon-text {
+    color: var(--color-neon);
+    text-shadow: 0 0 5px var(--color-neon), 0 0 10px var(--color-neon);
+}
+
+/* CABECERA Y BOTÓN CTA */
+.cyber-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    border-bottom: 2px solid var(--color-secondary); /* Borde de contraste */
+}
+
+.logo {
+    font-family: var(--font-heading);
+    font-size: 28px;
+    color: var(--color-text);
+}
+
+.neon-cta {
+    background-color: var(--color-neon);
+    color: var(--color-bg); 
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 2px;
+    font-weight: bold;
+    font-family: var(--font-heading);
+    box-shadow: 0 0 10px var(--color-neon); /* Efecto de brillo */
+    transition: all 0.3s;
+}
+
+.neon-cta:hover {
+    box-shadow: 0 0 20px var(--color-neon), 0 0 30px var(--color-neon);
+    transform: scale(1.05);
+}
+
+/* SECCIÓN HÉROE */
+.hero-future {
+    height: 60vh; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: left;
+    padding: 0 5%;
+}
+
+.hero-grid h1 {
+    font-size: 48px;
+    line-height: 1.1;
+}
+
+/* SECCIÓN DE PILARES/DATOS */
+.data-pillars {
+    padding: 80px 5%;
+    text-align: center;
+}
+
+.data-pillars h2 {
+    color: var(--color-secondary);
+    margin-bottom: 50px;
+}
+
+.pillar-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+.data-card {
+    background-color: rgba(43, 43, 63, 0.5); /* Fondo semitransparente */
+    border: 1px solid var(--color-secondary);
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 0 15px rgba(233, 69, 96, 0.3); /* Sombra de brillo rojiza */
+    flex-basis: 30%;
+    text-align: left;
+}
+
+.data-card h3 {
+    color: var(--color-neon); 
+    border-bottom: 1px dashed var(--color-neon); 
+    padding-bottom: 10px;
+}
+
+/* FOOTER TÉCNICO */
+.tech-footer {
+    background-color: black;
+    color: gray;
+    padding: 20px 5%;
+    text-align: center;
+    font-family: var(--font-heading);
+    font-size: 12px;
+    border-top: 1px solid var(--color-neon);
+}
+
+/* Responsive Básico */
+@media (max-width: 768px) {
+    .cyber-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    .pillar-container {
+        flex-direction: column;
+    }
+    .hero-grid h1 {
+        font-size: 32px;
+    }
+}
